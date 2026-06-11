@@ -1,0 +1,206 @@
+{
+  "abbr": "MEX",
+  "name": "Mexico",
+  "asOf": "2026-06-11",
+  "coach": "Javier Aguirre (third spell)",
+  "primaryFormation": "4-2-3-1",
+  "style": [
+    "Low-to-moderate pressing",
+    "Technical possession-based buildup",
+    "Direct paced transitions",
+    "Set-piece organization with blocks/screens",
+    "Width-focused attacking",
+    "Defensive structure prioritized"
+  ],
+  "strengths": [
+    "Exceptional defensive organization (0.4 goals conceded per game)",
+    "Home advantage with passionate support",
+    "Cohesive, intelligent midfield - Mexico's deepest position",
+    "Excellent left-wing play with quality profiles",
+    "Eight-game unbeaten run with recent friendly victories",
+    "Experienced tournament veterans throughout squad"
+  ],
+  "weaknesses": [
+    "Aging attack with limited depth - reliant on 34-year-old Jimenez",
+    "Lack of secondary goalscorers - vulnerable to key injuries",
+    "Historical pattern - eliminated in last 16 in seven consecutive World Cups (1994-2018)",
+    "Predictable and toothless at times - low shooting accuracy (2.8% in Copa 2024)",
+    "Midfield depth concerns despite quality - injury vulnerability evident"
+  ],
+  "keyPlayers": [
+    {
+      "name": "Raul Jimenez",
+      "role": "Striker/Forward",
+      "note": "Veteran focal point (123 caps, 44 goals); pulls defenders out of position; strong physical presence; 34 years old"
+    },
+    {
+      "name": "Edson Alvarez",
+      "role": "Defensive Midfielder/Captain",
+      "note": "Team captain; tempo-setter and play organizer; West Ham player; leadership and defensive security"
+    },
+    {
+      "name": "Guillermo Ochoa",
+      "role": "Goalkeeper",
+      "note": "40-year-old veteran in sixth World Cup; surpassing Antonio Carbajal's five appearances"
+    },
+    {
+      "name": "Johan Vasquez",
+      "role": "Defender",
+      "note": "Key component of rigid defensive structure that is team's primary strength"
+    },
+    {
+      "name": "Julian Quinones",
+      "role": "Left Winger",
+      "note": "Part of strengthened left-wing attack; offers technical quality and width exploitation"
+    },
+    {
+      "name": "Santiago Gimenez",
+      "role": "Forward/Secondary Striker",
+      "note": "Young attacking talent providing secondary striking option alongside veteran Jimenez"
+    }
+  ],
+  "matchLog": [
+    {
+      "date": "2026-06-11",
+      "opp": "South Africa",
+      "comp": "World Cup",
+      "venue": "H",
+      "gf": 2,
+      "ga": 0,
+      "result": "W",
+      "formation": null
+    },
+    {
+      "date": "2026-06-04",
+      "opp": "Serbia",
+      "comp": "friendly",
+      "venue": "H",
+      "gf": 5,
+      "ga": 1,
+      "result": "W",
+      "formation": null
+    },
+    {
+      "date": "2026-05-31",
+      "opp": "Australia",
+      "comp": "friendly",
+      "venue": "A",
+      "gf": 1,
+      "ga": 0,
+      "result": "W",
+      "formation": null
+    },
+    {
+      "date": "2026-05-22",
+      "opp": "Ghana",
+      "comp": "friendly",
+      "venue": "H",
+      "gf": 2,
+      "ga": 0,
+      "result": "W",
+      "formation": null
+    },
+    {
+      "date": "2026-03-31",
+      "opp": "Belgium",
+      "comp": "friendly",
+      "venue": "A",
+      "gf": 1,
+      "ga": 1,
+      "result": "D",
+      "formation": null
+    },
+    {
+      "date": "2026-03-28",
+      "opp": "Portugal",
+      "comp": "friendly",
+      "venue": "H",
+      "gf": 0,
+      "ga": 0,
+      "result": "D",
+      "formation": "4-1-4-1"
+    },
+    {
+      "date": "2026-02-25",
+      "opp": "Iceland",
+      "comp": "friendly",
+      "venue": "H",
+      "gf": 4,
+      "ga": 0,
+      "result": "W",
+      "formation": null
+    },
+    {
+      "date": "2026-01-25",
+      "opp": "Bolivia",
+      "comp": "friendly",
+      "venue": "A",
+      "gf": 1,
+      "ga": 0,
+      "result": "W",
+      "formation": null
+    },
+    {
+      "date": "2026-01-22",
+      "opp": "Panama",
+      "comp": "friendly",
+      "venue": "A",
+      "gf": 1,
+      "ga": 0,
+      "result": "W",
+      "formation": null
+    },
+    {
+      "date": "2025-11-19",
+      "opp": "Paraguay",
+      "comp": "friendly",
+      "venue": "H",
+      "gf": 1,
+      "ga": 2,
+      "result": "L",
+      "formation": null
+    },
+    {
+      "date": "2025-11-16",
+      "opp": "Uruguay",
+      "comp": "friendly",
+      "venue": "A",
+      "gf": 0,
+      "ga": 0,
+      "result": "D",
+      "formation": null
+    },
+    {
+      "date": "2025-10-15",
+      "opp": "Ecuador",
+      "comp": "friendly",
+      "venue": "H",
+      "gf": 1,
+      "ga": 1,
+      "result": "D",
+      "formation": null
+    },
+    {
+      "date": "2025-10-12",
+      "opp": "Colombia",
+      "comp": "friendly",
+      "venue": "A",
+      "gf": 0,
+      "ga": 4,
+      "result": "L",
+      "formation": null
+    },
+    {
+      "date": "2025-09-10",
+      "opp": "South Korea",
+      "comp": "friendly",
+      "venue": "A",
+      "gf": 2,
+      "ga": 2,
+      "result": "D",
+      "formation": null
+    }
+  ],
+  "formationRecord": [],
+  "confidence": "medium"
+}

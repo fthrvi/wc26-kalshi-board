@@ -1,0 +1,37 @@
+# ─────────── SECRETS — never commit ───────────
+# Kalshi / Anthropic keys, in any form, anywhere in the tree.
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.local.example
+**/*.pem
+**/*.key
+**/kalshi-key*
+**/secrets.local.json
+**/secrets.json
+
+# Per-user account activity / bot state (personal data — do not publish)
+web/data/botlog.json
+web/data/autolog.json
+web/data/autostate.json
+web/data/secrets.local.json
+
+# Transient report-pipeline artifacts
+reports/.dossiers-needed.json
+reports/.generation.log
+reports/.launchd.out.log
+reports/.launchd.err.log
+
+# ─────────── build / deps ───────────
+node_modules/
+.next/
+out/
+dist/
+*.tsbuildinfo
+next-env.d.ts
+
+# ─────────── OS / editor ───────────
+.DS_Store
+*.swp
+.idea/
+.vscode/

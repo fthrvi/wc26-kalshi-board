@@ -1,0 +1,236 @@
+{
+  "abbr": "RSA",
+  "name": "South Africa",
+  "asOf": "2026-06-11",
+  "coach": "Hugo Broos",
+  "primaryFormation": "4-2-3-1 / 4-3-3",
+  "style": [
+    "Mid-block compact defense",
+    "Selective pressing with tactical triggers",
+    "Rapid vertical transitions",
+    "Quick counter-press",
+    "Patient build-up play"
+  ],
+  "strengths": [
+    "Solid defensive structure with strong midfield work rate",
+    "Effective quick transition and counter-attacking play",
+    "Squad cohesion from Mamelodi Sundowns contingent",
+    "Mental fortitude and Broos' tactical discipline",
+    "Wing-back width and crossing delivery",
+    "Aerial outlet threat through physical striker"
+  ],
+  "weaknesses": [
+    "Elite finishing lacking (1.7 goals per match in qualifiers)",
+    "Vulnerable against low blocks",
+    "Limited tactical adaptability and Plan B options",
+    "Inconsistent pre-tournament form (2025 AFCON Round of 16)",
+    "Minimal European presence restricts technical caliber",
+    "Struggles against high-pressing opponents"
+  ],
+  "keyPlayers": [
+    {
+      "name": "Ronwen Williams",
+      "role": "Goalkeeper / Captain",
+      "note": "34-year-old leader with 62 caps; saved four penalties in 2023 AFCON"
+    },
+    {
+      "name": "Lyle Foster",
+      "role": "Striker",
+      "note": "Burnley forward, most expensive South African player (£6m), focal point of attack"
+    },
+    {
+      "name": "Teboho Mokoena",
+      "role": "Midfielder",
+      "note": "29-year-old with 50+ caps; hard-tackling with dangerous long-range shot"
+    },
+    {
+      "name": "Innocent Rayners",
+      "role": "Striker",
+      "note": "Partner to Foster in two-man forward partnership; operates in transition system"
+    }
+  ],
+  "matchLog": [
+    {
+      "date": "2026-06-06",
+      "opp": "Jamaica",
+      "comp": "friendly",
+      "venue": "N",
+      "formation": "4-2-3-1",
+      "gf": 1,
+      "ga": 1,
+      "result": "D"
+    },
+    {
+      "date": "2026-05-29",
+      "opp": "Nicaragua",
+      "comp": "Friendly",
+      "venue": "H",
+      "gf": 0,
+      "ga": 0,
+      "result": "D",
+      "formation": null
+    },
+    {
+      "date": "2026-03-27",
+      "opp": "Panama",
+      "comp": "friendly",
+      "venue": "H",
+      "formation": null,
+      "gf": 1,
+      "ga": 1,
+      "result": "D"
+    },
+    {
+      "date": "2026-01-04",
+      "opp": "Cameroon",
+      "comp": "AFCON",
+      "venue": "N",
+      "formation": "3-4-2-1",
+      "gf": 1,
+      "ga": 2,
+      "result": "L"
+    },
+    {
+      "date": "2025-12-29",
+      "opp": "Zimbabwe",
+      "comp": "AFCON",
+      "venue": "N",
+      "formation": "4-2-3-1",
+      "gf": 3,
+      "ga": 2,
+      "result": "W"
+    },
+    {
+      "date": "2025-12-26",
+      "opp": "Egypt",
+      "comp": "AFCON",
+      "venue": "N",
+      "formation": null,
+      "gf": 0,
+      "ga": 1,
+      "result": "L"
+    },
+    {
+      "date": "2025-12-22",
+      "opp": "Angola",
+      "comp": "AFCON",
+      "venue": "N",
+      "formation": "4-2-3-1",
+      "gf": 2,
+      "ga": 1,
+      "result": "W"
+    },
+    {
+      "date": "2025-10-14",
+      "opp": "Rwanda",
+      "comp": "WCQ",
+      "venue": "H",
+      "formation": null,
+      "gf": 3,
+      "ga": 0,
+      "result": "W"
+    },
+    {
+      "date": "2025-10-10",
+      "opp": "Zimbabwe",
+      "comp": "WCQ",
+      "venue": "H",
+      "formation": "4-2-3-1",
+      "gf": 0,
+      "ga": 0,
+      "result": "D"
+    },
+    {
+      "date": "2025-09-09",
+      "opp": "Nigeria",
+      "comp": "WCQ",
+      "venue": "H",
+      "formation": null,
+      "gf": 1,
+      "ga": 1,
+      "result": "D"
+    },
+    {
+      "date": "2025-09-05",
+      "opp": "Lesotho",
+      "comp": "WCQ",
+      "venue": "A",
+      "gf": 3,
+      "ga": 0,
+      "result": "W",
+      "formation": null
+    },
+    {
+      "date": "2025-06-15",
+      "opp": "Angola",
+      "comp": "COSAFA",
+      "venue": "H",
+      "formation": null,
+      "gf": 0,
+      "ga": 3,
+      "result": "L"
+    },
+    {
+      "date": "2025-06-13",
+      "opp": "Comoros",
+      "comp": "COSAFA",
+      "venue": "H",
+      "formation": null,
+      "gf": 3,
+      "ga": 1,
+      "result": "W"
+    },
+    {
+      "date": "2025-06-10",
+      "opp": "Mauritius",
+      "comp": "COSAFA",
+      "venue": "H",
+      "formation": null,
+      "gf": 0,
+      "ga": 0,
+      "result": "D"
+    },
+    {
+      "date": "2025-06-10",
+      "opp": "Mozambique",
+      "comp": "Friendly",
+      "venue": "H",
+      "gf": 2,
+      "ga": 0,
+      "result": "W",
+      "formation": null
+    },
+    {
+      "date": "2025-06-07",
+      "opp": "Zimbabwe",
+      "comp": "COSAFA",
+      "venue": "H",
+      "formation": null,
+      "gf": 2,
+      "ga": 0,
+      "result": "W"
+    },
+    {
+      "date": "2025-06-06",
+      "opp": "Tanzania",
+      "comp": "Friendly",
+      "venue": "H",
+      "gf": 0,
+      "ga": 0,
+      "result": "D",
+      "formation": null
+    },
+    {
+      "date": "2025-06-04",
+      "opp": "Mozambique",
+      "comp": "COSAFA",
+      "venue": "H",
+      "formation": null,
+      "gf": 0,
+      "ga": 1,
+      "result": "L"
+    }
+  ],
+  "formationRecord": [],
+  "confidence": "medium"
+}

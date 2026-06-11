@@ -1,0 +1,134 @@
+{
+  "abbr": "KOR",
+  "name": "Korea Republic",
+  "asOf": "2026-06-11",
+  "coach": "Hong Myung-bo",
+  "primaryFormation": "4-2-3-1",
+  "style": [
+    "High pressing",
+    "Quick transitions",
+    "Vertical attacking",
+    "Tactical flexibility",
+    "Speed-based",
+    "Disciplined positioning"
+  ],
+  "strengths": [
+    "Collective tactical discipline and organization",
+    "Physical intensity and athleticism",
+    "Speed in transitions and counter-attacking",
+    "Elite defensive solidity",
+    "Formation adaptability without disrupting cohesion"
+  ],
+  "weaknesses": [
+    "Struggles against physically dominant possession teams",
+    "Inconsistent conversion (excessive draws in qualifying)",
+    "Limited sustained possession control",
+    "Tactical consistency under sustained pressure"
+  ],
+  "keyPlayers": [
+    {
+      "name": "Son Heung-min",
+      "role": "Captain, Forward/Attacking Midfielder",
+      "note": "33 years old, 140 caps, 54 goals, fourth World Cup appearance, formerly Tottenham, now LAFC"
+    },
+    {
+      "name": "Kim Min-jae",
+      "role": "Center-back",
+      "note": "29 years old, Bayern Munich, consecutive Bundesliga titles 2024-25 and 2025-26, defensive foundation"
+    },
+    {
+      "name": "Lee Kang-in",
+      "role": "Advanced Midfielder/Playmaker",
+      "note": "PSG, creative flair and attacking intelligence"
+    },
+    {
+      "name": "Hwang Hee-chan",
+      "role": "Forward/Advanced Midfielder",
+      "note": "Wolves, dynamic attacking option"
+    },
+    {
+      "name": "Lee Jae-sung",
+      "role": "Central Midfielder",
+      "note": "Mainz, experienced campaigner, tactical intelligence"
+    },
+    {
+      "name": "Oh Hyeon-gyu",
+      "role": "Striker",
+      "note": "Besiktas, dynamic No. 9 option, high-level performance"
+    }
+  ],
+  "matchLog": [
+    {
+      "date": "2026-06-03",
+      "opp": "El Salvador",
+      "comp": "friendly",
+      "venue": "N",
+      "gf": 1,
+      "ga": 0,
+      "result": "W",
+      "formation": "3-4-2-1"
+    },
+    {
+      "date": "2026-05-30",
+      "opp": "Trinidad and Tobago",
+      "comp": "friendly",
+      "venue": "N",
+      "formation": "3-4-2-1",
+      "gf": 5,
+      "ga": 0,
+      "result": "W"
+    },
+    {
+      "date": "2026-03-31",
+      "opp": "Austria",
+      "comp": "friendly",
+      "venue": "A",
+      "gf": 0,
+      "ga": 1,
+      "result": "L",
+      "formation": "3-4-3"
+    },
+    {
+      "date": "2026-03-28",
+      "opp": "Ivory Coast",
+      "comp": "friendly",
+      "venue": "N",
+      "gf": 0,
+      "ga": 4,
+      "result": "L",
+      "formation": "3-4-2-1"
+    },
+    {
+      "date": "2025-06-10",
+      "opp": "Kuwait",
+      "comp": "WCQ",
+      "venue": "H",
+      "gf": 4,
+      "ga": 0,
+      "result": "W",
+      "formation": "4-2-3-1"
+    },
+    {
+      "date": "2025-06-05",
+      "opp": "Iraq",
+      "comp": "WCQ",
+      "venue": "A",
+      "gf": 2,
+      "ga": 0,
+      "result": "W",
+      "formation": "4-2-3-1"
+    },
+    {
+      "date": "2025-03-20",
+      "opp": "Oman",
+      "comp": "WCQ",
+      "venue": "H",
+      "formation": "4-2-3-1",
+      "gf": 1,
+      "ga": 1,
+      "result": "D"
+    }
+  ],
+  "formationRecord": [],
+  "confidence": "medium"
+}
